@@ -12,7 +12,8 @@
 
 ###
 
-<p align="left">Good news, I'm back from hybernation.</p>
+<p align="left"><s>Good news, I'm back from hybernation.</s></p>
+<p align="left">Nvm, Study phase again.</p>
 
 ###
 
